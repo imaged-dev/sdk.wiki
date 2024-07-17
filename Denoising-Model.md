@@ -99,3 +99,4 @@ int main(int argc, char **argv) {
 The `imaged::SDK` provides comprehensive tools for restoring noisy images using the denoising model. By setting the appropriate configuration options, loading the model, and running inference, you can leverage these powerful features in your applications.
 
 ### Links
+[Model at Google Drive](https://drive.google.com/file/d/1GZWLmJfkVjBYMH1WHDC7WS0ePfy_LMNq/view?usp=sharing)
