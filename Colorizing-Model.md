@@ -96,7 +96,7 @@ int main(int argc, char **argv) {
 
 ### Conclusion
 
-The `imaged::SDK` provides comprehensive tools for colorizing black-and-white images. By setting the appropriate configuration options, loading the model, and running inference, you can leverage these powerful features in your applications. The unit tests ensure that these functionalities work as expected, providing confidence in the reliability of the SDK. Any files saved in the `outputs` directory during testing can be safely deleted to keep your workspace clean.
+The `imaged::SDK` provides comprehensive tools for colorizing black-and-white images. By setting the appropriate configuration options, loading the model, and running inference, you can leverage these powerful features in your applications.
 
 ### Links
 [Model at Google Drive](https://drive.google.com/file/d/1sXNnKMDgU1DSUlHebjcnBVBKRlH_Y1wL/view?usp=sharing)
