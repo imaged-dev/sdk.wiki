@@ -105,4 +105,4 @@ int main(int argc, char **argv) {
 The `imaged::SDK` provides an easy and efficient way to detect NSFW content in images using the NSFW model. By properly configuring the model path, loading the model, and running inference, you can ensure that your application can effectively filter inappropriate content. This guide should help you get started with integrating and using the NSFW detection feature in your projects.
 
 ### Links
-[Download at Google Drive](https://drive.google.com/file/d/1cIG9JEoV0MvZwvOPEbVtW5ey5Fc31FLh/view?usp=sharing)
+[Model at Google Drive](https://drive.google.com/file/d/1cIG9JEoV0MvZwvOPEbVtW5ey5Fc31FLh/view?usp=sharing)
