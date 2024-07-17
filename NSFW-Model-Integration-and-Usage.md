@@ -1,4 +1,4 @@
-### NSFW Model Integration and Usage
+### Overview
 
 The `imaged::SDK` provides powerful tools for various image processing tasks, including the ability to detect not-safe-for-work (NSFW) content in images. This guide explains how to configure and use the NSFW model within the SDK.
 
