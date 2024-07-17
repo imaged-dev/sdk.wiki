@@ -2,14 +2,6 @@
 
 The `ConfigurationOptions` class in the `imaged::SDK` namespace is designed to manage configuration options for the SDK. It provides methods for loading configuration options from JSON files, setting and getting option values, printing all options, and overriding specific options for different models.
 
-### Features
-
-- **Configuration Loading**: Load configuration options from predefined or specified JSON files.
-- **Option Management**: Set and get configuration options with support for multiple data types.
-- **Option Printing**: Print all current configuration options.
-- **Option Clearing**: Clear all configuration options.
-- **Option Overriding**: Override inference options for specific models.
-
 ### Methods
 
 #### Public Methods
