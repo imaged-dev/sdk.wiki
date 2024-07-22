@@ -55,8 +55,6 @@ if (response.error) {
     for (size_t i = 0; i < response.objects.size(); ++i) {
         const auto &object = response.objects[i];
         printf("label: %s (%d)\n", object.label.c_str(), object.id);
-        std::string path = "../assets/unit_tests/images/outputs/masks/ob_" + std::to_string(i) + ".jpg";
-        object.mask.save(path);
         printf("score %f id %d\n", object.score, object.id);
         printf("y %d x %d w %d h %d\n", object.boundingBox.y, object.boundingBox.x, object.boundingBox.width, object.boundingBox.height);
     }
